@@ -1,0 +1,28 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fundo amarelo -->
+  <rect width="400" height="400" fill="#FFDD00"/>
+  
+  <!-- Símbolo geométrico do BB -->
+  <g transform="translate(200, 200)">
+    <!-- Forma principal superior esquerda -->
+    <path d="M-150,-80 L-50,-180 L50,-80 L-50,20 Z" fill="#0066CC"/>
+    
+    <!-- Forma principal central -->
+    <path d="M-50,20 L50,-80 L150,20 L50,120 Z" fill="#0066CC"/>
+    
+    <!-- Forma principal inferior -->
+    <path d="M-50,20 L50,120 L-50,220 L-150,120 Z" fill="#0066CC"/>
+    
+    <!-- Espaço amarelo central superior -->
+    <path d="M-30,-40 L30,-100 L90,-40 L30,20 Z" fill="#FFDD00"/>
+    
+    <!-- Espaço amarelo central inferior -->
+    <path d="M-30,60 L30,0 L90,60 L30,120 Z" fill="#FFDD00"/>
+    
+    <!-- Pequeno triângulo superior direito -->
+    <path d="M110,-100 L170,-100 L170,-40 Z" fill="#0066CC"/>
+    
+    <!-- Pequeno triângulo inferior esquerdo -->
+    <path d="M-170,140 L-110,140 L-170,200 Z" fill="#0066CC"/>
+  </g>
+</svg>
